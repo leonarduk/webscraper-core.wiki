@@ -1,0 +1,5 @@
+* [KanBan Board](https://huboard.com/leonarduk/webscraper-core/#/)
+* [CI Build server](https://travis-ci.org/leonarduk/webscraper-core)
+* [Code reviews](https://reviewable.io/reviews/leonarduk/webscraper-core#-)
+* [Test Code Coverage](https://codecov.io/gh/leonarduk/webscraper-core)
+* [Technical Debt](https://www.codacy.com/app/github_65/webscraper-core/dashboard)
